@@ -32,7 +32,7 @@ Note that you need to replace 'lidarr.ip' and 'port' with the IP address of the 
     "monitored": true,
     "path": "C:\\Test\\Alien Ant Farm\\truANT (2003)",
     "profileId": 2,
-    "releaseDate": "2017-08-19T00:00:00Z",
+    "releaseDate": "2003-08-08T00:00:00Z",
     "artist": {
       "name": "Alien Ant Farm",
       "foreignArtistId": "8ac6cc32-8ddf-43b1-9ac4-4b04f9053176",
