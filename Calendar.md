@@ -26,59 +26,58 @@ Note that you need to replace 'lidarr.ip' and 'port' with the IP address of the 
 
 ````JSON
 [
-{
-title: "truANT",
-artistId: 2,
-monitored: true,
-path: "C:\Test\Alien Ant Farm\truANT (2003)",
-profileId: 2,
-releaseDate: "2017-08-19T00:00:00Z",
-artist: {
-name: "Alien Ant Farm",
-foreignArtistId: "aaaaa_aaaaa_aaaa",
-tadbId: 0,
-discogsId: 0,
-overview: "Alien Ant Farm is an American rock band that formed in Riverside, California, United States, in 1996. Their name comes from an idea original guitarist Terry Corso had about aliens and the Earth: "it was just my daydream about our planet being seeded by entities from other dimensions."[1] They have released five studio albums, and have sold over 5 million units worldwide. The band is best known for their Michael Jackson cover "Smooth Criminal."",
-images: [ ],
-members: [ ],
-path: "C:\Test\Alien Ant Farm",
-profileId: 2,
-albumFolder: true,
-monitored: true,
-genres: [
-"alternative metal",
-"alternative rock",
-"funk metal",
-"industrial metal",
-"nu metal",
-"pop punk",
-"pop rock",
-"post-grunge",
-"rap metal",
-"rap rock",
-"rock"
-],
-cleanName: "alienantfarm",
-tags: [ ],
-added: "2017-07-08T05:27:16.5290674Z",
-addOptions: {
-searchForMissingTracks: false,
-ignoreTracksWithFiles: true,
-ignoreTracksWithoutFiles: false,
-monitored: false
-},
-nameSlug: "alienantfarm",
-id: 2
-},
-images: [ ],
-statistics: {
-trackFileCount: 0,
-trackCount: 12,
-totalTrackCount: 0,
-sizeOnDisk: 0,
-percentOfTracks: 0
-},
-id: 4
-}
+  {
+    "title": "truANT",
+    "artistId": 2,
+    "monitored": true,
+    "path": "C:\\Test\\Alien Ant Farm\\truANT (2003)",
+    "profileId": 2,
+    "releaseDate": "2017-08-19T00:00:00Z",
+    "artist": {
+      "name": "Alien Ant Farm",
+      "foreignArtistId": "8ac6cc32-8ddf-43b1-9ac4-4b04f9053176",
+      "tadbId": 113859,
+      "overview": "Alien Ant Farm is an American rock band that formed in Riverside, California, United States, in 1996. Their name comes from an idea original guitarist Terry Corso had about aliens and the Earth: \"it was just my daydream about our planet being seeded by entities from other dimensions.\"[1] They have released five studio albums, and have sold over 5 million units worldwide. The band is best known for their Michael Jackson cover \"Smooth Criminal.\"",
+      "images": [],
+      "members": [],
+      "path": "C:\\Test\\Alien Ant Farm",
+      "profileId": 2,
+      "albumFolder": true,
+      "monitored": true,
+      "genres": [
+        "alternative metal",
+        "alternative rock",
+        "funk metal",
+        "industrial metal",
+        "nu metal",
+        "pop punk",
+        "pop rock",
+        "post-grunge",
+        "rap metal",
+        "rap rock",
+        "rock"
+      ],
+      "cleanName": "alienantfarm",
+      "tags": [],
+      "added": "2017-07-08T05:27:16.5290674Z",
+      "addOptions": {
+        "searchForMissingTracks": false,
+        "ignoreTracksWithFiles": true,
+        "ignoreTracksWithoutFiles": false,
+        "monitored": false
+      },
+      "nameSlug": "alienantfarm",
+      "id": 2
+    },
+    "images": [],
+    "statistics": {
+      "trackFileCount": 0,
+      "trackCount": 12,
+      "totalTrackCount": 0,
+      "sizeOnDisk": 0,
+      "percentOfTracks": 0.0
+    },
+    "id": 4
+  }
 ]
 ````
