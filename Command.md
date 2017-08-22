@@ -100,7 +100,7 @@ Search for all albums by an artist
 ##### Parameters ######
 
 Required:
-`artistId (int)   
+`artistId (int)`
 
 ---
 
