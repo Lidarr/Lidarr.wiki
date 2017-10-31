@@ -3,5 +3,10 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 ### Getting Started ###
 - [[Installation]]
 
+### Additional Configuration ###
+- [[Release Branches]]
+- [[Profiles]]
+- [[Custom Post Processing Scripts]]
+
 ### Misc ###
 - [[API]]
