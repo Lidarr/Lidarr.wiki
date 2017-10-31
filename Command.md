@@ -1,8 +1,8 @@
 ## GET ##
 
 ```
-api/command
-api/command/{id}
+api/v1/command
+api/v1/command/{id}
 ```
 
 ##### Summary #####
@@ -18,7 +18,7 @@ Optional:
 
 ##### Returns ######
 
-For `api/command`
+For `api/v1/command`
 
 An array of JSON objects
 
