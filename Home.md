@@ -8,5 +8,8 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 - [[Profiles]]
 - [[Custom Post Processing Scripts]]
 
+### Troubleshooting ###
+- [[AppData Directory]]
+
 ### Misc ###
 - [[API]]
