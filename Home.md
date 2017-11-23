@@ -6,7 +6,6 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 ### Additional Configuration ###
 - [[Release Branches]]
 - [[Profiles]]
-- [[Metadata Profiles]]
 - [[Custom Post Processing Scripts]]
 
 ### Troubleshooting ###
