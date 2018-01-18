@@ -53,5 +53,7 @@ Where:
 - [[Rootfolder]]
 - [[Artist]]
 - [[Artist-Lookup]]
+- [[Album]]
+- [[Album-Lookup]]
 - [[System-Status]]
 - [[System-Backup]]
