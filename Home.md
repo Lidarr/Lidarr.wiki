@@ -2,6 +2,7 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 
 ### Getting Started ###
 - [[Installation]]
+- [[Installation (FreeBSD/FreeNAS)]]
 
 ### Additional Configuration ###
 - [[Release Branches]]
