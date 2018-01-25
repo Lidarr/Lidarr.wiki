@@ -33,7 +33,7 @@ Required:
 `id (int)`
 
 Optional:
-`deleteFiles (bool)` - if true the series folder and all files will be deleted when the series is deleted
+`deleteFiles (bool)` - if true the artist folder and all files will be deleted when the artist is deleted
 
 ##### Returns JsonObject ######
 ````JSON
