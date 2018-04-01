@@ -23,6 +23,6 @@ _This will not install the bits from that branch immediately, it will happen dur
 
 2. Newer versions that are not yet installed will have an update button next to them, clicking that button will install the update.
 
-## Can I switch from develop back to master? ##
+## Can I switch from develop back to master, or nightly to develop? ##
 We don't recommend manually switching back to master, since other branches are commonly running newer code which might not be compatible with the older code in master.
 We have plans to mitigate this in the future.
