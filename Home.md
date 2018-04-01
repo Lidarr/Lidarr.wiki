@@ -13,5 +13,10 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 - [[AppData Directory]]
 - [[Log Files]]
 
+### Development ###
+- [[Setup Development Environment]]
+- [[Issue Labeling Legend]]
+
+
 ### Misc ###
 - [[API]]
