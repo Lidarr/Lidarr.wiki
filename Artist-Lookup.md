@@ -15,13 +15,13 @@ Or you can use `lidarr:f59c5520-5f46-4d2c-b2c4-822eabf53419` if you know the pro
 #### Full Breakdown: ####
 
 ```
-curl --request GET "localhost:8989/api/Artist/lookup?term=Linkin%20Park&apikey=YOURAPIKEY"
+curl --request GET "localhost:8989/api/v1/Artist/lookup?term=Linkin%20Park&apikey=YOURAPIKEY"
 ```
   
 -- or --
 
 ```
-curl --request GET "localhost:8989/api/Artist/lookup?term=Lidarr:f59c5520-5f46-4d2c-b2c4-822eabf53419&apikey=YOURAPIKEY"
+curl --request GET "localhost:8989/api/v1/Artist/lookup?term=Lidarr:f59c5520-5f46-4d2c-b2c4-822eabf53419&apikey=YOURAPIKEY"
 ```
 
 ##### Returns Array ######
