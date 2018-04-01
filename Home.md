@@ -16,7 +16,7 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 ### Development ###
 - [[Contributing]]
 - [[Setup Development Environment]]
-- [[Issue Labeling Legend]]
+- [[Issue Labeling Scheme]]
 
 
 ### Misc ###
