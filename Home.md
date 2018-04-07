@@ -3,6 +3,7 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 ### Getting Started ###
 - [[Installation]]
 - [[Installation (FreeBSD/FreeNAS)]]
+- [[Autostart on Linux]]
 
 ### Additional Configuration ###
 - [[Release Branches]]
