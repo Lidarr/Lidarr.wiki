@@ -1,3 +1,5 @@
+## Init.d Script (Debian/Ubuntu) ##
+
 ```
 #! /bin/sh
 ### BEGIN INIT INFO
