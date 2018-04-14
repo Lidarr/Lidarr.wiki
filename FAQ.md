@@ -1,0 +1,1 @@
+### Why does Lidarr only show studio albums, How do I find singles or EPs? ###
