@@ -13,3 +13,6 @@ Lidarr currently only supports album downloads.
 
 ### Why doesn't artist X show up in search?
 Search is still a work in progress. Artists that don't show up in search may be added by searching for `lidarr:mbid` where `mbid` is the Musicbrainz ID of the artist.
+
+### Lidarr matched an album with too many tracks. How can I change the Album to the correct Release?
+Open the Album details page and select the Edit Icon in the top nav. There you can find a dropdown of all releases tied to that Album.
