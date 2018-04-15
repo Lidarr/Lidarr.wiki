@@ -11,6 +11,10 @@ Required:
 
 `artistId (int)`
 
+Optional:
+
+`albumId (int)`
+
 ##### Returns JsonArray ######
 
 ```JSON
