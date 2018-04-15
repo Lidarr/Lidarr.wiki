@@ -7,7 +7,19 @@ Gets monitored albums that are missing from disk
 
 ##### Parameters ######
 
-*None*
+Optional:
+
+`page (int)` - 1-indexed Default: 1
+
+`pageSize (int)` - Default: 10
+
+`sortKey (string)` - `releaseDate`, `albumTitle`, `artist.sortName` - Default: releaseDate
+
+`sortDir (string)` - `asc` or `desc` - Default: asc
+
+`includeArtist` - `true` or `false` - Default: false
+
+`monitored` - `true` or `false` - Default: true
 
 ##### Returns JsonArray ######
 
