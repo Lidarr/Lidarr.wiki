@@ -7,7 +7,15 @@ Gets item in activity queue
 
 ##### Parameters ######
 
-*None*
+Optional:
+
+`page (int)` - 1-indexed Default: 1
+
+`pageSize (int)` - Default: 10
+
+`sortKey (string)` - `estimatedCompletionTime`, `timeleft`, `artist.sortName`, `album.title`, `progress`, `quality` - Default: timeleft
+
+`sortDir (string)` - `asc` or `desc` - Default: asc
 
 ##### Returns JsonArray ######
 
