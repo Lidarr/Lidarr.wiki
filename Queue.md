@@ -17,6 +17,10 @@ Optional:
 
 `sortDir (string)` - `asc` or `desc` - Default: asc
 
+`includeArtist` - `true` or `false` - Default: false
+
+`includeAlbum` - `true` or `false` - Default: false
+
 ##### Returns JsonArray ######
 
 ```JSON
