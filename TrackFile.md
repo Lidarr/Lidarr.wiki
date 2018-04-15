@@ -1,4 +1,4 @@
-**Endpoint: "/trackFile"**
+**Endpoint: "/trackfile"**
 
 ## GET ##
 
