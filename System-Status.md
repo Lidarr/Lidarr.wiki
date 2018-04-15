@@ -13,7 +13,7 @@ Returns system status
 ```JSON
 
 {
-  "version": "2.0.0.1121",
+  "version": "0.2.0.321",
   "buildTime": "2017-07-08T20:49:36.5560392Z",
   "isDebug": false,
   "isProduction": true,
