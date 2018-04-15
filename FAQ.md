@@ -1,5 +1,7 @@
 ### Why does Lidarr only show studio albums, How do I find singles or EPs? ###
 
+Lidarr defaults to only bringing in studio albums for each artist. However, you can expand the album types per an artist, or for your entire library by utilizing [[metadata profiles]]. 
+
 ### Lidarr grabbed a release, why can’t it import it? ###
 
 ### Why can't I add a various artists album?
