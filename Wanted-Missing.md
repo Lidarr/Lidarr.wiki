@@ -3,7 +3,7 @@
 ## GET ##
 
 ##### Summary #####
-Gets monitored albums that are missing from disk
+Returns albums that are missing from disk
 
 ##### Parameters ######
 
