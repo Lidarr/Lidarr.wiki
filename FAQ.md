@@ -11,7 +11,7 @@ Various Artists and other meta artists on Musicbrainz are due to the number of e
 Not at the moment.
 
 ### Can I download single tracks?
-Lidarr currently only supports album downloads.
+Lidarr works by searching for and downloading full releases, therefore individual tracks cannot be downloaded unless they were released as a single by the artist.
 
 ### Why doesn't artist X show up in search?
 Search is still a work in progress. Artists that don't show up in search may be added by searching for `lidarr:mbid` where `mbid` is the Musicbrainz ID of the artist.
