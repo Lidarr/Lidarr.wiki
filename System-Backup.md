@@ -31,3 +31,22 @@ Returns the list of available backups
 Backups can be downloaded by using the host URL + URL Base (if configured) + the path returned (ie: `http://localhost:8686/urlbase/backup/update/lidarr_backup_2017.08.17_22.00.00.zip`)
 
 A new backup can be taken using the [backup command](Command#backup)
+
+## POST ##
+
+##### Summary #####
+Restores a given backup
+
+##### Parameters ######
+
+Required:
+
+`id (int)`
+
+##### Response (JSON Array) #####
+```JSON
+  {
+    "restartRequired": "true"
+  }
+```
+
