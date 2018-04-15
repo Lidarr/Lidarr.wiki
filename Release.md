@@ -33,7 +33,7 @@ Required:
     "ageMinutes": 2173241.4145156252,
     "size": 1023371000,
     "indexerId": 1,
-    "indexer": "NZBgeek",
+    "indexer": "Nzb4you",
     "releaseGroup": "PERFECT",
     "releaseHash": "",
     "title": "Imagine Dragons-Night Visions Live-CD-FLAC-2014-PERFECT",
