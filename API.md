@@ -46,6 +46,7 @@ Where:
 - [[History]]
 - [[Images]]
 - [[Wanted Missing]]
+- [[Wanted Cutoff]]
 - [[Queue]]
 - [[Profile]]
 - [[Release]]
