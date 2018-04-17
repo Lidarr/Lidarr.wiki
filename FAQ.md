@@ -1,3 +1,6 @@
+### Why isn't Lidarr accessible remotely on Windows?
+Binding to an externally accessible interface on Windows requires running as admin.
+
 ### Why does Lidarr only show studio albums, How do I find singles or EPs? ###
 
 Lidarr defaults to only bringing in studio albums for each artist. However, you can expand the album types per an artist, or for your entire library by utilizing [[Metadata Profiles]]. 
