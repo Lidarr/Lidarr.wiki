@@ -6,6 +6,6 @@
 
 ## Torrent ##
 
-### Gazelle Based APIs ###
+### Gazelle ###
 ### Torznab ###
 ### Waffles ###
