@@ -16,7 +16,7 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 - [[Log Files]]
 
 ### Development ###
-- [[Contributing]]
+- [Contributing](https://github.com/lidarr/Lidarr/blob/develop/CONTRIBUTING.md)
 - [[Setup Development Environment]]
 - [[Issue Labeling Scheme]]
 
