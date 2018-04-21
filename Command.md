@@ -132,7 +132,7 @@ Instruct Lidarr to rename all files in the provided artist.
 ---
 
 ### Backup ###
-Instruct Lidarr to perform a backup of it's database and config file (nzbdrone.db and config.xml)
+Instruct Lidarr to perform a backup of it's database and config file (lidarr.db and config.xml)
 
 ##### Parameters ######
 
