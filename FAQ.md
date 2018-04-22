@@ -1,5 +1,5 @@
 ### Why isn't Lidarr accessible remotely on Windows?
-Binding to an externally accessible interface on Windows requires running as admin.
+Binding to an externally accessible interface on Windows requires running as admin. If you have Lidarr running as a Service, stop the service. Open C:/ProgramData/Lidarr/bin/ and run Lidarr.exe as admin. You can then shutdown Lidarr and start the service.
 
 ### Why does Lidarr only show studio albums, How do I find singles or EPs? ###
 
