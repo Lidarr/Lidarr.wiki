@@ -6,6 +6,7 @@
 * [Git](https://git-scm.com/downloads)
 * [NodeJS](https://nodejs.org/en/download/) (Node 6.X.X or higher)
 * [Yarn](https://yarnpkg.com/)
+* .NET 4.6.1 or Mono equivalent. 
 
 ### Setup
 
