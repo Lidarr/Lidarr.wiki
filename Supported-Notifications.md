@@ -1,5 +1,25 @@
 ## Notifications
 
+### Pushalot
+
+Website: https://pushalot.com/
+
+### PushBullet
+
+Website: https://www.pushbullet.com/
+
+### Pushover
+
+Website: https://pushover.net/
+
+### Growl
+
+Website: http://growl.info/
+
+### Prowl
+
+Website: http://www.prowlapp.com/
+
 ## Media Centers/Servers
 
 ### Subsonic
