@@ -28,7 +28,7 @@ Lidarr can execute a custom script when new albums are imported or a artist is r
 | lidarr_download_id | The hash of the torrent/NZB file downloaded (used to uniquely identify the download in the download client) |
 
 
-##### On Album Download #####
+##### On Track Download/On Upgrade #####
 
 | Environment Variable | Details |
 |---|---|
@@ -58,7 +58,7 @@ Lidarr can execute a custom script when new albums are imported or a artist is r
 | lidarr_download_client | The client the torrent/NZB was passed to |
 | lidarr_download_id | The hash of the torrent/NZB file downloaded (used to uniquely identify the download in the download client) |
 
-##### On Track Download/On Upgrade #####
+##### On Album Download #####
 
 | Environment Variable | Details |
 |---|---|
