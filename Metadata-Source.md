@@ -1,1 +1,1 @@
-Missing page, please create
+Metadata source allows you to point Lidarr to an alternate metadata server than our standard hosted server. See https://github.com/lidarr/LidarrAPI.Metadata for instructions on setting up a local instance of the Lidarr metadata-api. 
