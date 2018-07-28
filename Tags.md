@@ -1,4 +1,3 @@
-# Tags
 Tags give custom tags to artists to allow filtering.
 
 ## Adding
