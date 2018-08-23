@@ -1,4 +1,4 @@
-**Endpoint: "/profile"**
+**Endpoint: "/qualityprofile"**
 
 ## GET ##
 
