@@ -47,6 +47,6 @@ NOTE: PlexGuide Installs Docker on your Machine
 2. Select "Program Suite Installer"
 3. Type lidarr
 4. Lidarr will install in under 15 seconds
-5. Follow screen instructions on how to access (example lidarr - sonarr.domain.com, ipv4:8686, domain:8686)
+5. Follow screen instructions on how to access (example lidarr - lidarr.domain.com, ipv4:8686, domain:8686)
 
 ![](https://plexguide.com/news/wp-content/uploads/2018/08/Snip20180824_90.png)
