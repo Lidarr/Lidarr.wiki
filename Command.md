@@ -30,7 +30,7 @@ For `api/command/{id}`
   "startedOn": "0001-01-01T00:00:00Z",
   "stateChangeTime": "2014-02-05T05:09:09.2366139Z",
   "sendUpdatesToClient": true,
-  "state": "pending",
+  "status": "pending",
   "id": 24
 }
 ````
@@ -57,7 +57,7 @@ Required:
   "startedOn": "0001-01-01T00:00:00Z",
   "stateChangeTime": "2014-02-05T05:09:09.2366139Z",
   "sendUpdatesToClient": true,
-  "state": "pending",
+  "status": "pending",
   "id": 24
 }
 ````
