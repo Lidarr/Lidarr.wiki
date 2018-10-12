@@ -37,8 +37,6 @@ services:
   lidarr:
     container_name: lidarr
     image: linuxserver/docker-lidarr
-    environment:
-      - TZ=<timezone>
     ports:
       - "8686:8686"
     volumes:
