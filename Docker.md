@@ -1,4 +1,4 @@
-To get up and running with Lidarr docker you can use the **unofficial** docker image provided by [LinuxServer](https://github.com/linuxserver).
+To get up and running with Lidarr on [Docker](https://docs.docker.com/) you can use the **unofficial** docker image provided by [LinuxServer](https://github.com/linuxserver).
 
 https://github.com/linuxserver/docker-lidarr
 
