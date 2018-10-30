@@ -36,7 +36,7 @@ version: '2'
 services:
   lidarr:
     container_name: lidarr
-    image: linuxserver/docker-lidarr
+    image: linuxserver/lidarr
     ports:
       - "8686:8686"
     volumes:
