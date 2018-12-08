@@ -28,7 +28,7 @@ Running Lidarr in a Docker container eases setup and reduces package installatio
 
 _Mono 5.8 or later is required._
 
-1. Download latest version and unpack to eg: `/opt`
+1. Download latest version from https://github.com/lidarr/Lidarr/releases and unpack to eg: `/opt`
 2. Create Lidarr user and group, eg:
 ``` bash
 useradd -s /bin/false -d /var/lib/lidarr/ -r -m -U lidarr
