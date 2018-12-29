@@ -48,7 +48,7 @@ _Mono 5.8 or later is required._
 
 ``` sudo mono --debug /opt/Lidarr/Lidarr.exe ```
 
-### Autostart follow next step ###
+### Autostart, permanently, follow next step ###
 5. Create Lidarr user and group, eg:
 ``` bash
 useradd -s /bin/false -d /var/lib/lidarr/ -r -m -U lidarr
