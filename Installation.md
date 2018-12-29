@@ -46,7 +46,7 @@ Running Lidarr in a Docker container eases setup and reduces package installatio
 
 `sudo tar -xzvf Lidarr.develop.0.5.0.583.linux.tar.gz ### _<---edit name same as latest version!`_
 
-4. Try Tto run in shell - **/!\ not permanently /!\**
+4. Try to run in shell - **/!\ not permanently /!\**
 
 ``` sudo mono --debug /opt/Lidarr/Lidarr.exe ```
 
