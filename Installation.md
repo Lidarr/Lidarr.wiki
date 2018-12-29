@@ -40,7 +40,7 @@ _Mono 5.8 or later is required._
 
 `sudo wget https://github.com/lidarr/Lidarr/releases/download/v0.5.0.583/Lidarr.develop.0.5.0.583.linux.tar.gz`
 
-3.Extract package
+3. Extract package
 
 `sudo tar -xzvf Lidarr.develop.0.5.0.583.linux.tar.gz ### _<---edit name same as latest version!`_
 
