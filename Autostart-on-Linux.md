@@ -5,6 +5,19 @@ Modern Linux systems have been updated to use the new systemd standard. The meth
 
 _Be sure to modify the user, group, mono path and install directory._
 
+Like this :
+
+Create Lidarr user and group, eg:
+``` bash
+useradd -s /bin/false -d /var/lib/lidarr/ -r -m -U lidarr
+```
+Change owner and permissions for lidarr application files:
+``` bash
+chown -R lidarr:lidarr   /opt/Lidarr
+chmod -R a=,a+X,u+rw,g+r /opt/Lidarr
+```
+
+
 Create the file lidarr.service with the content:
 ```
 [Unit]
@@ -45,6 +58,9 @@ Start Lidarr via systemd and verify status.
 systemctl start lidarr.service
 systemctl status lidarr.service
 ```
+
+Lidarr should be available on port 8686, for example: http://localhost:8686
+
 
 ## Init.d Script (Debian/Ubuntu) ##
 
