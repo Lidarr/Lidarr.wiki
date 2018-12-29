@@ -42,7 +42,7 @@ _Mono 5.8 or later is required._
 
 4. Try Tto run in shell - **/!\ not permanently /!\**
 
-`sudo mono --debug /opt/Lidarr/Lidarr.exe`
+``` sudo mono --debug /opt/Lidarr/Lidarr.exe ```
 
 ### Autostart follow next step ###
 5. Create Lidarr user and group, eg:
