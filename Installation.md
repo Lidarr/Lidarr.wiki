@@ -27,6 +27,7 @@ Running Lidarr in a Docker container eases setup and reduces package installatio
 # Linux #
 
 _Mono 5.8 or later is required._ 
+
 0. Download here
 
 `https://www.mono-project.com/download/stable/`
