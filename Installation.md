@@ -34,7 +34,7 @@ cd /opt
 
 2. Download Lidar.tar.gz <--- Download latest version here https://github.com/lidarr/Lidarr/releases
 
-sudo wget https://github.com/lidarr/Lidarr/releases/download/v0.5.0.583/Lidarr.develop.0.5.0.583.linux.tar.gz
+``` sudo wget https://github.com/lidarr/Lidarr/releases/download/v0.5.0.583/Lidarr.develop.0.5.0.583.linux.tar.gz ```
 
 3.Extract package
 
