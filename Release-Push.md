@@ -8,7 +8,7 @@ Required:
 
 `downloadUrl (string)`
 
-`protocol (Usenet or Torrent)`
+`downloadProtocol (Usenet or Torrent)`
 
 `publishDate (ISO8601 Date)`
 
