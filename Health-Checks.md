@@ -10,7 +10,9 @@ Mono version 4.x and higher are also available and provides a better experience 
 
 #### fpcalc missing
 
-Lidarr will soon be able to use chromaprint audio fingerprinting to identify tracks.  This depends on an external binary, which is distributed with Lidarr for Windows and macOS but must be provided independently on Linux.  To fix this on Linux, install the appropriate package using your package manager:
+Lidarr will soon be able to use chromaprint audio fingerprinting to identify tracks.  This depends on an external binary, which is distributed with Lidarr for Windows and macOS but must be provided independently on Linux.  
+
+To fix this on Linux, install the appropriate package using your package manager:
 
 | Distribution | Package |
 |--------------|---------|
@@ -18,6 +20,8 @@ Lidarr will soon be able to use chromaprint audio fingerprinting to identify tra
 | Fedora/CentOS | `chromaprint-tools` |
 | Arch | `chromaprint` |
 | OpenSUSE | `chromaprint-fpcalc` |
+
+If this occurs on Windows or macOS then make sure the file `fpcalc.exe` or `fpcalc` bundled with the installer is in the application directory.
 
 #### New update is available ####
 
