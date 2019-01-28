@@ -8,6 +8,17 @@ These health checks are periodically performed performed by Lidarr and on certai
 Lidarr is written in .Net and requires Mono to run. Versions of 3.10 and above resolved various stability issues we experienced in the past and is considered the minimum supported version.   
 Mono version 4.x and higher are also available and provides a better experience on certain platforms.
 
+#### fpcalc missing
+
+Lidarr will soon be able to use chromaprint audio fingerprinting to identify tracks.  This depends on an external binary, which is distributed with Lidarr for Windows and macOS but must be provided independently on Linux.  To fix this on Linux, install the appropriate package using your package manager:
+
+| Distribution | Package |
+|--------------|---------|
+| Debian/Ubuntu | `libchromaprint-tools` |
+| Fedora/CentOS | `chromaprint-tools` |
+| Arch | `chromaprint` |
+| OpenSUSE | `chromaprint-fpcalc` |
+
 #### New update is available ####
 
 Rejoice, the developers have released a new update. This generally means awesome new features and squashed piles of bugs (right?).
