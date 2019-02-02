@@ -21,6 +21,7 @@ Area labels define which part of the code base a issue or pull request relates t
 ## Status Labels ##
 
 Status labels define the current status of the issue/pull request 
+- Accepted
 
 ## Priority Labels ##
 
