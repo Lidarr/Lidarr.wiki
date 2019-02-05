@@ -68,6 +68,29 @@ You should inspect System->Logs to see what the reason is for the failures.
 
 If you no longer use this download client, disable it in Lidarr to prevent the errors.
 
+#### Permissions error
+
+Lidarr needs access to your files to move/rename.  Make sure the user running Lidarr has read/write permissions on your download and library directories.
+
+#### Bad remote path mapping
+
+If your download client is on a different host then you will most likely need to tell Lidarr how paths on the remote host translate to local paths.
+
+Settings->Download Client->Remote Path Mapping is an option to configure Lidarr to translate the remote path to something locally accessible.
+
+For example:   
+If I configured a remote Sabznzbd instance with the Host `10.2.3.4` in Lidarr. And that Sabnzbd instance uses `/sda3/download/sabnzbd/completed` as root folder for completed downloads. And that path is available as `\\10.2.3.4\sabnzbd\completed` on my Windows machine.   
+Then you would add a Remote Path Mapping for:   
+- Host=`10.2.3.4`
+- RemotePath=`/sda3/download/sabnzbd`   
+- LocalPath=`\\10.2.3.4\sabnzbd`
+
+#### Docker: Bad remote path mapping
+
+A download client in a docker container is similar to the remote download client case above.  As well as setting the remote path mapping correctly you will also need to make sure that the relevant directories are mounted in the container.
+
+If you are unsure how to do this you should consider not using docker and running Lidarr natively.
+
 #### Enable Completed Download Handling ####
 
 Lidarr requires Completed Download Handling or a properly configured Drone Factory to be able to import files that were downloaded by the download client. It is recommended to enable Completed Download Handling.
