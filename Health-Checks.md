@@ -20,6 +20,7 @@ To fix this on an native Linux instance, install the appropriate package using y
 | Fedora/CentOS | `chromaprint-tools` |
 | Arch | `chromaprint` |
 | OpenSUSE | `chromaprint-fpcalc` |
+| Synology | `chromaprint` |
 
 If you are using [[Docker|Docker]] then make sure your container is up-to-date.  The recommended LinuxServer container has already been updated to include this new dependency.
 
