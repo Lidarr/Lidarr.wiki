@@ -1,5 +1,17 @@
-### Artist Naming
+## Artist Naming
 
-### Album Folder Naming
+### Available Tokens
 
-### Track Naming
+### Examples
+
+## Album Folder Naming
+
+### Available Tokens
+
+### Examples
+
+## Track Naming
+
+### Available Tokens
+
+### Examples
