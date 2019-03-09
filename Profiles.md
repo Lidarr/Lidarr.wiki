@@ -5,3 +5,4 @@
 - [[Quality Profiles]]
 - [[Language Profiles]]
 - [[Metadata Profiles]]
+- [[Release Profiles]]
