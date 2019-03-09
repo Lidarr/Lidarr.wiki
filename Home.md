@@ -5,6 +5,7 @@ The Lidarr wiki can help guide you through installation and setup as well as hel
 - [[Installation (FreeBSD/FreeNAS)]]
 - [Installation (Docker)](https://github.com/lidarr/Lidarr/wiki/Docker)
 - [[Autostart on Linux]]
+- [[Setup Guide]]
 - [[FAQ]]
 
 ### Additional Configuration ###
