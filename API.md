@@ -37,6 +37,10 @@ Where:
 
 ## Endpoints ##
 
+- [[Artist]]
+- [[Artist-Lookup]]
+- [[Album]]
+- [[Album-Lookup]]
 - [[Calendar]]
 - [[Command]]
 - [[Diskspace]]
@@ -45,14 +49,11 @@ Where:
 - [[Wanted Missing]]
 - [[Wanted Cutoff]]
 - [[Queue]]
+- [[Parse]]
 - [[Profile]]
 - [[Release]]
 - [[Release/Push|Release-Push]]
 - [[Rootfolder]]
-- [[Artist]]
-- [[Artist-Lookup]]
-- [[Album]]
-- [[Album-Lookup]]
 - [[Track]]
 - [[TrackFile]]
 - [[System-Status]]
