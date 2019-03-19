@@ -2,6 +2,8 @@
 
 Lidarr can write metadata for matched tracks to the audio file (e.g. ID3 tags).  This data contains the track title, artist track number etc. as well as MusicBrainz identifiers.  The result should be similar to that of [MusicBrainz Picard](https://picard.musicbrainz.org/), though we currently don't populate all of the fields that Picard does.
 
+Note that if you enable this option then the files on disk will be changed.  If the files are part of a torrent you are seeding then the torrent will be corrupted.
+
 ## Options
 
 By default, tag writing is disabled.  The available options are described below.
