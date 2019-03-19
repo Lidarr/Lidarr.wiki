@@ -4,9 +4,13 @@ Lidarr can write metadata for matched tracks to the audio file (e.g. ID3 tags). 
 
 Note that if you enable this option then the files on disk will be changed.  If the files are part of a torrent you are seeding then the torrent will be corrupted.
 
-## Options
+## Usage
 
-By default, tag writing is disabled.  The available options are described below.
+You can manually update tags using the 'Mass Editor' page or via the 'Preview Retag' buttons in the Artist and Album detail pages.
+
+You can configure Lidarr to write tags on import using the options described below.
+
+## Options
 
 ### Never
 The default.  Lidarr will never alter the files on disk.
