@@ -7,7 +7,12 @@ Gets information about Albums
 
 ##### Parameters ######
 
+Required:
 *None*
+
+Optional:
+`includeAllArtistAlbums (bool)`
+
 
 ##### Returns JsonArray ######
 
