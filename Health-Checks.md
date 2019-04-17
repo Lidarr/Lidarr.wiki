@@ -20,7 +20,7 @@ To fix this on a native Linux instance, install the appropriate package using yo
 | Fedora/CentOS | `chromaprint-tools` |
 | Arch | `chromaprint` |
 | OpenSUSE | `chromaprint-fpcalc` |
-| Synology | `chromaprint` |
+| Synology | `chromaprint` [Troubleshooting](https://github.com/lidarr/Lidarr/issues/746) |
 
 If you are using [[Docker|Docker]] then make sure your container is up-to-date.  The recommended LinuxServer container has already been updated to include this new dependency.
 
