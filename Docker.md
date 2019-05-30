@@ -13,6 +13,8 @@ docker create \
   linuxserver/lidarr
 ```
 
+A more detailed guide to setting up Sonarr, Radarr and Lidarr in docker is available [here](https://old.reddit.com/r/usenet/wiki/docker).
+
 ## Parameters
 
 | Parameter | Function |
