@@ -106,7 +106,7 @@ Sample script using the Lidarr environment variables to create EDL files for all
 An example script to trigger beets is [here](https://gist.github.com/ta264/77443a3de790babbd4f5ce6b9af64f4d).  You need to have your beets config file setup correctly.  An example is [here](https://gist.github.com/ta264/2cb2de25755976bf3f5e7901835209d5).
 
 Key points:
- - This will not work on Lidarr `0.5.0.583`.  It requires nightly or a (yet to be released) `0.6.0` build.
+ - This will not work on Lidarr `0.5.0.583`.  It requires nightly or a `0.6.0` build.
  - `directory` must be your (only) root directory in Lidarr
  - `import\copy` must be `no` to prevent beets moving files
  - You should configure beets file naming to match your lidarr file naming to avoid nasty surprises
