@@ -36,12 +36,12 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-**Move the file to your system directory**
+**Install the file to your system directory**
 
 Typically located in `/etc/systemd/system/`, **verify before proceeding**. Will differ based on distribution.
 
 ```bash
-mv lidarr.service /etc/systemd/system/
+sudo install -m 644 lidarr.service /etc/systemd/system/
 ```
 
 **Add Lidarr to startup**
