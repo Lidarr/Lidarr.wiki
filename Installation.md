@@ -40,7 +40,7 @@ Running Lidarr in a Docker container eases setup and reduces package installatio
 
 2. Download Lidar.tar.gz: https://github.com/lidarr/Lidarr/releases _<--- Download latest version here_
 
-`sudo wget https://github.com/lidarr/Lidarr/releases/download/v0.5.0.583/Lidarr.develop.0.6.2.883.linux.tar.gz`
+`sudo wget https://github.com/lidarr/Lidarr/releases/download/v0.6.2.883/Lidarr.develop.0.6.2.883.linux.tar.gz`
 
 3. Extract package
 
