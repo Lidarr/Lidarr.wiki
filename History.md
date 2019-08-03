@@ -49,7 +49,6 @@ Optional:
         }
       },
       "qualityCutoffNotMet": false,
-      "languageCutoffNotMet": false,
       "date": "2018-04-15T04:26:17.4202245Z",
       "downloadId": "bbc4393453452118b6b90be",
       "eventType": "grabbed",
@@ -74,10 +73,6 @@ Optional:
       "artistId": 495,
       "trackId": 0,
       "sourceTitle": "Imagine Dragons - Night Visions (2013)(flac)",
-      "language": {
-        "id": 1,
-        "name": "English"
-      },
       "quality": {
         "quality": {
           "id": 6,
@@ -89,7 +84,6 @@ Optional:
         }
       },
       "qualityCutoffNotMet": false,
-      "languageCutoffNotMet": false,
       "date": "2018-04-15T04:25:18.4240684Z",
       "downloadId": "e1bd10ca582943454353f4fa541dee",
       "eventType": "downloadFailed",
