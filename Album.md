@@ -231,7 +231,6 @@ Optional:
             ],
             "path": "/music/Red Hot Chili Peppers",
             "qualityProfileId": 1,
-            "languageProfileId": 1,
             "metadataProfileId": 1,
             "albumFolder": true,
             "monitored": true,
