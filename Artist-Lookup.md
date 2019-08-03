@@ -68,7 +68,6 @@ curl --request GET "localhost:8686/api/v1/Artist/lookup?term=lidarr:f59c5520-5f4
     ],
     "remotePoster": "http://assets.fanart.tv/fanart/music/f59c5520-5f46-4d2c-b2c4-822eabf53419/artistthumb/linkin-park-4fd5c1bd895b7.jpg",
     "qualityProfileId": 0,
-    "languageProfileId": 0,
     "metadataProfileId": 0,
     "albumFolder": false,
     "monitored": false,
