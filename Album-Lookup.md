@@ -184,7 +184,6 @@ curl --request GET "localhost:8686/api/v1/Album/lookup?term=lidarr:b5b4bb4b-8ba5
             ],
             "path": "/music/Linkin Park",
             "qualityProfileId": 1,
-            "languageProfileId": 1,
             "metadataProfileId": 1,
             "albumFolder": true,
             "monitored": true,
