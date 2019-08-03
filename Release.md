@@ -39,10 +39,6 @@ Required:
     "title": "Imagine Dragons-Night Visions Live-CD-FLAC-2014-PERFECT",
     "discography": false,
     "sceneSource": false,
-    "language": {
-      "id": 1,
-      "name": "English"
-    },
     "artistName": "Imagine Dragons",
     "albumTitle": "Night Visions Live",
     "approved": false,
