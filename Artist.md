@@ -110,10 +110,6 @@ Returns the artist with the matching ID or 404 if no matching artist is found
                 "qualityProfile": {
                     "isLoaded": false
                 },
-                "languageProfileId": 1,
-                "languageProfile": {
-                    "isLoaded": false
-                },
                 "metadataProfileId": 1,
                 "metadataProfile": {
                     "isLoaded": false
@@ -151,7 +147,6 @@ Returns the artist with the matching ID or 404 if no matching artist is found
     ],
     "path": "/music/Red Hot Chili Peppers",
     "qualityProfileId": 1,
-    "languageProfileId": 1,
     "metadataProfileId": 1,
     "albumFolder": true,
     "monitored": true,
