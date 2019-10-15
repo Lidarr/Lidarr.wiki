@@ -44,7 +44,7 @@ Running Lidarr in a Docker container eases setup and reduces package installatio
 
 3. Extract package
 
-`sudo tar -xzvf Lidarr.develop.0.6.2.883.linux.tar.gz` _<--- Edit name same as latest version!_
+`sudo tar -xzvf Lidarr.*.linux.tar.gz`
 
 4. Try to run in shell - /!\ not permanently /!\
 
