@@ -107,3 +107,20 @@ Optional:
   ]
 }
 ```
+
+## DELETE ##
+
+##### Summary #####
+Removes an Item from Queue and Download Client
+
+##### Parameters ######
+
+Required:
+
+`id (int)` - Unique ID of the queue item
+
+Optional: 
+
+`blacklist (bool)` - `true` or `false` - Set to 'true' to blacklist after delete
+
+`skipredownload (bool)` - `true` or `false` - Set to 'true' to skip automatic re-download after delete
