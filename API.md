@@ -39,24 +39,4 @@ Where:
 
 ## Endpoints ##
 
-- [[Artist]]
-- [[Artist-Lookup]]
-- [[Album]]
-- [[Album-Lookup]]
-- [[Calendar]]
-- [[Command]]
-- [[Diskspace]]
-- [[History]]
-- [[Images]]
-- [[Wanted Missing]]
-- [[Wanted Cutoff]]
-- [[Queue]]
-- [[Parse]]
-- [[Profile]]
-- [[Release]]
-- [[Release/Push|Release-Push]]
-- [[Rootfolder]]
-- [[Track]]
-- [[TrackFile]]
-- [[System-Status]]
-- [[System-Backup]]
+Full API Docs can be found at https://lidarr.audio/docs/api/
