@@ -62,4 +62,4 @@ https://github.com/rakshasa/rtorrent
 rTorrent is a text-based ncurses BitTorrent client written in C++,[4] based on the libTorrent libraries for Unix, whose author's goal is "a focus on high performance and good code".
 
 ## **Torrent Blackhole**
-This is a method that Lidarr uses to allow you the user to select any application you want to use as your Torrent downloader. Lidarr will drop the .torrent/.magnet file into a directory. This directory should the 'watch' directory of your application of choice to pick up the .torrent/.magnet file.
+This is a method that Lidarr uses to allow you the user to select any application you want to use as your Torrent downloader. Lidarr will drop the .torrent/.magnet file into a directory. This directory should be the 'watch' directory of your application of choice to pick up the .torrent/.magnet file.
