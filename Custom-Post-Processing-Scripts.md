@@ -65,7 +65,7 @@ Lidarr can execute a custom script when new albums are imported or a artist is r
 
 | Environment Variable | Details |
 |---|---|
-| lidarr_eventtype | Download |
+| lidarr_eventtype | AlbumDownload |
 | lidarr_artist_id | Internal ID of the artist |
 | lidarr_artist_name | Name of the artist |
 | lidarr_artist_path | Full path to the artist |
