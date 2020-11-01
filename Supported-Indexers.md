@@ -19,7 +19,7 @@ Website: https://omgwtfnzbs.me/
 Gazelle is a webframwork geared torward private bittorrent trackers. Focusing mainly on music.
 https://github.com/WhatCD/Gazelle/wiki/JSON-API-Documentation
 
-Presets: Apollo.rip, Redacted.ch
+Presets: Oprheus.network, REDACTED.ch, Notwhat.cd
 ### Torznab ###
 Torznab is a wordplay on Torrent and Newznab. It uses the same structure and syntax as the Newznab API specification, but exposing torrent-specific attributes and .torrent files. Thus supports a recent rss feed AND backlog searching capabilities. The specification is not maintained and supported by the Newznab organization. (The same api specification is shared with nZEDb)
 
