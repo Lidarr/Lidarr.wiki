@@ -1,3 +1,9 @@
+# This Wiki is no longer updated and out of date; see http://wiki.servarr.com/Lidarr
+
+
+
+
+
 The Lidarr wiki can help guide you through installation and setup as well as help resolve common problems and answer frequently asked questions.
 
 ### Getting Started ###
